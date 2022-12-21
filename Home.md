@@ -1,5 +1,5 @@
 # Welcome to the ALT-4-2022 wiki!
-This wiki will host more in depth views into some of the projects from their creators and will explain how to correctly view and deploy our code.
+This wiki will host more in depth views into some of the projects from their creators and general tips to do with utilising the code effectively
 
 
 
